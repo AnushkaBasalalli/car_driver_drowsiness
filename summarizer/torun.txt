@@ -1,8 +1,0 @@
-backend
-
-pip install -r requirements.txt
-$env:GROQ_API_KEY="*********"  or create a new key from console.groq.com 
-python app.py
-
-
-run frontend run live server of index.html
